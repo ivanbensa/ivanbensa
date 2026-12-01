@@ -16,7 +16,8 @@ Languages & frameworks
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="38" height="38">&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js" width="38" height="38">&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=astro&amp;theme=dark" alt="Astro" title="Astro" width="38" height="38">
+  <img src="https://skillicons.dev/icons?i=astro&amp;theme=dark" alt="Astro" title="Astro" width="38" height="38">&nbsp;&nbsp;
+  <a href="https://github.com/lumosframework/lumos-for-astro"><img src="https://github.com/lumosframework.png?size=80" alt="Lumos for Astro" title="Lumos for Astro" width="38" height="38"></a>
 </p>Styling, design & CMS
 <p>
   <br>
