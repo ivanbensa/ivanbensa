@@ -36,16 +36,7 @@ Development tools
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webstorm/webstorm-original.svg" alt="WebStorm" title="WebStorm" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="38" height="38">
-</p>🚀 Selected work
-Restaurant Dalmacija ↗
-A Croatian restaurant in Berlin. Guests can browse menus in German, Croatian or English, check allergens and request a table via WhatsApp.
-JavaScript · Bootstrap · JSON
-
-KOS Jednota Hložany
-A bilingual website for a Slovak cultural association in Serbia. Visitors can explore its folklore groups, performances and photo gallery in Slovak or Serbian.
-Astro · Tailwind CSS
-📊 GitHub activity
-<p align="center">
+</p><p align="center">
   <a href="https://github.com/ivanbensa?tab=overview"><img width="495" src="https://github-readme-streak-stats-eight.vercel.app/?user=ivanbensa&amp;hide_border=true&amp;background=112639&amp;ring=65E6C1&amp;fire=65E6C1&amp;currStreakLabel=65E6C1&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;sideLabels=B8CCDA&amp;dates=A7BECD&amp;stroke=35536B" alt="Ivan's GitHub contribution streak"></a>
 </p><p align="center">
   <a href="https://github.com/ivanbensa?tab=repositories">Browse my repositories →</a>
