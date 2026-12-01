@@ -9,6 +9,7 @@
 </p>💻 Tech stack
 Languages & frameworks
 <p>
+  <br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="38" height="38">&nbsp;&nbsp;
@@ -16,21 +17,22 @@ Languages & frameworks
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" title="React" width="38" height="38">&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=nextjs&amp;theme=dark" alt="Next.js" title="Next.js" width="38" height="38">&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=astro&amp;theme=dark" alt="Astro" title="Astro" width="38" height="38">
-</p>
-Styling & design
+</p>Styling, design & CMS
 <p>
+  <br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" title="Bootstrap" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webflow/webflow-original.svg" alt="Webflow" title="Webflow" width="38" height="38">&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=wordpress" alt="WordPress" title="WordPress" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="38" height="38">
-</p>
-Backend & database
+</p>Backend & database
 <p>
+  <br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" title="MongoDB" width="38" height="38">
-</p>
-Development tools
+</p>Development tools
 <p>
+  <br>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" title="Git" width="38" height="38">&nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=github&amp;theme=dark" alt="GitHub" title="GitHub" width="38" height="38">&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webstorm/webstorm-original.svg" alt="WebStorm" title="WebStorm" width="38" height="38">&nbsp;&nbsp;
